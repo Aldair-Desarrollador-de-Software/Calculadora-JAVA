@@ -16,7 +16,7 @@
 ## 📸 Captura de la aplicación compilada
 
 <p align="center">
-  <img src="screenshot.png" alt="Calculadora JAVA en ejecución" width="320">
+  <img width="300" height="430" alt="image" src="https://github.com/user-attachments/assets/fc0f68fd-bcd2-4dfa-a775-475fd37bb264" />
 </p>
 
 > Captura real tomada compilando el proyecto con `javac` y ejecutando la clase `TestCalculadora` — así luce la interfaz al abrirla.
